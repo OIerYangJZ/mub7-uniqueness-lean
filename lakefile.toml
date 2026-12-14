@@ -1,0 +1,12 @@
+name = "PMUB"
+defaultTargets = ["MUB7"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "master"
+
+# Lean 源文件平铺在 PMUB 根目录，不另建子目录。
+[[lean_lib]]
+name = "MUB7"
+roots = ["MUB7", "MUB7Cp", "MUB7Val", "MUB7Pair", "MUB7LinAlg", "MUB7Frob", "MUB7PolyObs", "MUB7Res", "MUB7UnitRank", "MUB7Span", "MUB7Unit33", "MUB7Unit4", "MUB7Unit43", "MUB7UnitLift", "MUB7Label", "MUB7TriBase", "MUB7TriRank", "MUB7Tri", "MUB7Deep", "MUB7LocData", "MUB7DeepLocal", "MUB7DeepFinal", "MUB7Lift5", "MUB7Petrescu", "MUB7PetrescuHad", "MUB7Sec5A", "MUB7Sec5B", "MUB7Sec5C", "MUB7Defs", "MUB7Standard", "MUB7Graph", "MUB7Main"]
