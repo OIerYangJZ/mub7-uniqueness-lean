@@ -76,12 +76,42 @@ satisfies all the restrictions.
 | Combinatorics of the 28 edges | `MUB7Graph` |
 | Assembly | `MUB7Main`, `MUB7` (axiom report) |
 
-## Informal proof
+## Informal proof and supplementary material
 
-The informal proof is given in the accompanying paper and its supplementary
-material. Some source comments refer to earlier informal notes by file name
-(for example `notes/unit-pair.md`); these notes are not part of this
-repository, and the corresponding arguments are in the paper.
+The informal proof is given in the accompanying paper (arXiv identifier to be
+added) and its supplementary material, included here as
+[`supplement/mub7-uniqueness-supplement.pdf`](supplement/mub7-uniqueness-supplement.pdf).
+The supplement contains the complete proofs of the longest case analyses and,
+in its Section S5, tables relating the sections of the paper to the Lean files
+and declarations.
+
+Some source comments refer to earlier informal notes by file name (for example
+`notes/unit-pair.md`). These notes are not part of this repository. The table
+below lists, note by note, the corresponding parts of the paper (numbers refer
+to the paper; S-numbers to the supplement).
+
+| Note cited in comments | Corresponding part of the paper |
+|---|---|
+| `main-proof.md` | the paper as a whole; its §§1–5 correspond to §§3–7 of the paper |
+| `four-petrescu-reduction.md` | §3, Lemma 3.4 |
+| `valuation-classes.md` | §4.1, Proposition 4.3, Corollary 4.4, Proposition 4.5 |
+| `three-classes-graph.md` | Proposition 4.6 |
+| `valuation-table-classification.md` | Proposition 4.7 (proof in Section S1) |
+| `three-classes-rigidity.md` | Proposition 4.6 (Step 5), Proposition 4.8 |
+| `three-classes-petrescu.md` | Proposition 4.8, §4.5 |
+| `three-classes-boundary.md` | Lemmas 4.9–4.10 |
+| `three-classes-lift.md` | Proposition 4.11 |
+| `unit-pair.md` | Theorem 6.1, Corollary 6.2 |
+| `unit-triangle.md` | Theorem 6.3 |
+| `petrescu-unit-rank.md` | Theorem 7.1 |
+| `depth-unit-anchor.md` | Lemma 7.2 |
+| `petrescu-deep-alignment.md` | Proposition 7.3, Corollary 7.4, Theorems 7.5 and 7.7 |
+| `ppd-leading-terms.md` | Lemma 7.2, Theorem 7.7 |
+| `petrescu-character.md` | Lemma 7.6 |
+| `petrescu-four-bases.md` | §7.5, Theorem 7.8 (proofs in Section S4) |
+| `petrescu-common-triple.md` | Proposition 7.9 |
+| `reverse-mixed.md` | Proposition 7.10 |
+| `reverse-middle.md` | Proposition 7.11 |
 
 ## Citation
 
