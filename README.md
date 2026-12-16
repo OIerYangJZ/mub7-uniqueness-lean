@@ -78,8 +78,9 @@ satisfies all the restrictions.
 
 ## Informal proof and supplementary material
 
-The informal proof is given in the accompanying paper (arXiv identifier to be
-added) and its supplementary material, included here as
+The informal proof is given in the accompanying paper,
+[arXiv:2612.23626](https://arxiv.org/abs/2612.23626), and its supplementary
+material, included here as
 [`supplement/mub7-uniqueness-supplement.pdf`](supplement/mub7-uniqueness-supplement.pdf).
 The supplement contains the complete proofs of the longest case analyses and,
 in its Section S5, tables relating the sections of the paper to the Lean files
@@ -115,7 +116,11 @@ to the paper; S-numbers to the supplement).
 
 ## Citation
 
-Archived on Zenodo: [10.5281/zenodo.25141977](https://doi.org/10.5281/zenodo.25141977)
+Paper: J. Yang, Y. Liu, Y. Li and X.-H. Deng, *Uniqueness of complete sets of
+mutually unbiased bases in dimension seven*,
+[arXiv:2612.23626](https://arxiv.org/abs/2612.23626) (2026).
+
+Code archived on Zenodo: [10.5281/zenodo.25141977](https://doi.org/10.5281/zenodo.25141977)
 (all versions).
 
 ## License
